@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T07:20:54+00:00",
+  "generated": "2026-12-23T06:55:11+00:00",
   "fx": {
     "EUR_USD": 1.08,
     "GBP_USD": 1.27
@@ -22,6 +22,201 @@
   },
   "records": {
     "Deals": [
+      {
+        "Date": "2026-12-10",
+        "Buyer": "BMS",
+        "Seller": "Halia Therapeutics",
+        "Structure": "Acquisition",
+        "Upfront": "$1.8B",
+        "Total Deal Value": "$1.8B",
+        "Modality": "Small molecule",
+        "Indication": "Myelodysplastic syndromes",
+        "Source": "Link",
+        "URL": "https://www.businesswire.com/news/home/20261209465626/en/Bristol-Myers-Squibb-to-Acquire-Halia-Therapeutics",
+        "category": "Deals",
+        "side": "deal",
+        "url": "https://www.businesswire.com/news/home/20261209465626/en/Bristol-Myers-Squibb-to-Acquire-Halia-Therapeutics",
+        "date": "2026-12-10",
+        "Upfront_parsed": {
+          "raw": "$1.8B",
+          "currency": "USD",
+          "musd": 1800.0,
+          "musd_native": 1800.0
+        },
+        "Total Deal Value_parsed": {
+          "raw": "$1.8B",
+          "currency": "USD",
+          "musd": 1800.0,
+          "musd_native": 1800.0
+        },
+        "value_musd": 1800.0,
+        "investors": []
+      },
+      {
+        "Date": "2026-12-09",
+        "Buyer": "Sobi",
+        "Seller": "Ribo",
+        "Structure": "Discovery collaboration",
+        "Upfront": "$100M",
+        "Total Deal Value": "$4.4B",
+        "Modality": "siRNA",
+        "Indication": "Hematology",
+        "Source": "Link",
+        "URL": "https://www.sobi.com/en/press-releases/sobi-enters-strategic-partnership-ribo-usd-100-million-upfront-advance-six-sirna-programmes-haematology-nephrology-and-cardiometabolic",
+        "category": "Deals",
+        "side": "deal",
+        "url": "https://www.sobi.com/en/press-releases/sobi-enters-strategic-partnership-ribo-usd-100-million-upfront-advance-six-sirna-programmes-haematology-nephrology-and-cardiometabolic",
+        "date": "2026-12-09",
+        "Upfront_parsed": {
+          "raw": "$100M",
+          "currency": "USD",
+          "musd": 100.0,
+          "musd_native": 100.0
+        },
+        "Total Deal Value_parsed": {
+          "raw": "$4.4B",
+          "currency": "USD",
+          "musd": 4400.0,
+          "musd_native": 4400.0
+        },
+        "value_musd": 4400.0,
+        "investors": []
+      },
+      {
+        "Date": "2026-12-09",
+        "Buyer": "Roche",
+        "Seller": "Progentos Therapeutics",
+        "Structure": "Acquisition",
+        "Upfront": null,
+        "Total Deal Value": "$1.45B",
+        "Modality": "Small molecule",
+        "Indication": "Multiple sclerosis",
+        "Source": "Link",
+        "URL": "https://endpoints.news/roche-bets-up-to-1-5b-on-progentos-to-expand-ms-portfolio/?u=61dd93dd-d6ad-42ae-8a69-898f48a18950&s=email&c=ead60ced-579dc2d6-23c7558f&utm_medium=email&utm_campaign=1299%20-%20Roche%20to%20buy%20an%20MS%20biotech%20Enterprise&utm_content=1299%20-%20Roche%20to%20buy%20an%20MS%20biotech%20Enterprise+CID_65f179e5f685efee4db74bd2e97ae242&utm_source=ENDPOINTS%20emails&utm_term=Roche%20bets%20up%20to%2015B%20on%20Progentos%20to%20expand%20MS%20portfolio",
+        "category": "Deals",
+        "side": "deal",
+        "url": "https://endpoints.news/roche-bets-up-to-1-5b-on-progentos-to-expand-ms-portfolio/?u=61dd93dd-d6ad-42ae-8a69-898f48a18950&s=email&c=ead60ced-579dc2d6-23c7558f&utm_medium=email&utm_campaign=1299%20-%20Roche%20to%20buy%20an%20MS%20biotech%20Enterprise&utm_content=1299%20-%20Roche%20to%20buy%20an%20MS%20biotech%20Enterprise+CID_65f179e5f685efee4db74bd2e97ae242&utm_source=ENDPOINTS%20emails&utm_term=Roche%20bets%20up%20to%2015B%20on%20Progentos%20to%20expand%20MS%20portfolio",
+        "date": "2026-12-09",
+        "Upfront_parsed": null,
+        "Total Deal Value_parsed": {
+          "raw": "$1.45B",
+          "currency": "USD",
+          "musd": 1450.0,
+          "musd_native": 1450.0
+        },
+        "value_musd": 1450.0,
+        "investors": []
+      },
+      {
+        "Date": "2026-12-02",
+        "Buyer": "Gilead",
+        "Seller": "Genesis Molecular AI",
+        "Structure": "Discovery collaboration",
+        "Upfront": "$25M",
+        "Total Deal Value": "$1.3B",
+        "Modality": "AI drug discovery",
+        "Indication": null,
+        "Source": "Link",
+        "URL": "https://www.globenewswire.com/news-release/2026/12/02/3413837/0/en/genesis-molecular-ai-expands-strategic-collaboration-with-gilead-sciences-to-advance-ai-driven-drug-discovery.html",
+        "category": "Deals",
+        "side": "deal",
+        "url": "https://www.globenewswire.com/news-release/2026/12/02/3413837/0/en/genesis-molecular-ai-expands-strategic-collaboration-with-gilead-sciences-to-advance-ai-driven-drug-discovery.html",
+        "date": "2026-12-02",
+        "Upfront_parsed": {
+          "raw": "$25M",
+          "currency": "USD",
+          "musd": 25.0,
+          "musd_native": 25.0
+        },
+        "Total Deal Value_parsed": {
+          "raw": "$1.3B",
+          "currency": "USD",
+          "musd": 1300.0,
+          "musd_native": 1300.0
+        },
+        "value_musd": 1300.0,
+        "investors": []
+      },
+      {
+        "Date": "2026-12-01",
+        "Buyer": "Lilly",
+        "Seller": "Biolojic Design",
+        "Structure": "Discovery collaboration",
+        "Upfront": null,
+        "Total Deal Value": "$1B",
+        "Modality": "Multispecific antibodies",
+        "Indication": null,
+        "Source": "Link",
+        "URL": "https://endpoints.news/lillys-latest-ai-biotech-deal-jjs-icotyde-performs-well-against-crohns/?u=61dd93dd-d6ad-42ae-8a69-898f48a18950&s=email&c=79153abc-19d75272-6d8dc52b&utm_medium=email&utm_campaign=2586%20-%20Is%20inflammation%20the%20key%20to%20Alzheimers%20Enterprise&utm_content=2586%20-%20Is%20inflammation%20the%20key%20to%20Alzheimers%20Enterprise+CID_9bcb53b1699f68acf5aa1c82e4fa3f7d&utm_source=ENDPOINTS%20emails&utm_term=Lillys%20latest%20AI%20biotech%20deal%20JJs%20Icotyde%20performs%20well%20against%20Crohns",
+        "category": "Deals",
+        "side": "deal",
+        "url": "https://endpoints.news/lillys-latest-ai-biotech-deal-jjs-icotyde-performs-well-against-crohns/?u=61dd93dd-d6ad-42ae-8a69-898f48a18950&s=email&c=79153abc-19d75272-6d8dc52b&utm_medium=email&utm_campaign=2586%20-%20Is%20inflammation%20the%20key%20to%20Alzheimers%20Enterprise&utm_content=2586%20-%20Is%20inflammation%20the%20key%20to%20Alzheimers%20Enterprise+CID_9bcb53b1699f68acf5aa1c82e4fa3f7d&utm_source=ENDPOINTS%20emails&utm_term=Lillys%20latest%20AI%20biotech%20deal%20JJs%20Icotyde%20performs%20well%20against%20Crohns",
+        "date": "2026-12-01",
+        "Upfront_parsed": null,
+        "Total Deal Value_parsed": {
+          "raw": "$1B",
+          "currency": "USD",
+          "musd": 1000.0,
+          "musd_native": 1000.0
+        },
+        "value_musd": 1000.0,
+        "investors": []
+      },
+      {
+        "Date": "2026-12-01",
+        "Buyer": "Shionogi",
+        "Seller": "F2G Ltd",
+        "Structure": "Acquisition",
+        "Upfront": "$800M",
+        "Total Deal Value": "$1.55B",
+        "Modality": "Antifungal",
+        "Indication": "Aspergillus infection",
+        "Source": "Link",
+        "URL": "https://www.shionogi.com/global/en/news/2026/12/202612011.html",
+        "category": "Deals",
+        "side": "deal",
+        "url": "https://www.shionogi.com/global/en/news/2026/12/202612011.html",
+        "date": "2026-12-01",
+        "Upfront_parsed": {
+          "raw": "$800M",
+          "currency": "USD",
+          "musd": 800.0,
+          "musd_native": 800.0
+        },
+        "Total Deal Value_parsed": {
+          "raw": "$1.55B",
+          "currency": "USD",
+          "musd": 1550.0,
+          "musd_native": 1550.0
+        },
+        "value_musd": 1550.0,
+        "investors": []
+      },
+      {
+        "Date": "2026-11-30",
+        "Buyer": "Biogen",
+        "Seller": "Metis TechBio",
+        "Structure": "Discovery collaboration",
+        "Upfront": null,
+        "Total Deal Value": "$500M",
+        "Modality": "tLNP",
+        "Indication": "Muscle targeting",
+        "Source": "Link",
+        "URL": "https://endpoints.news/biogen-and-metis-lnp-deal-mixed-results-for-novartis-in-skin-disease/?u=61dd93dd-d6ad-42ae-8a69-898f48a18950&s=email&c=79153abc-94db044f-e0819316&utm_medium=email&utm_campaign=2585%20-%20Summit%20finally%20beats%20Keytruda%20in%20global%20trial%20Enterprise&utm_content=2585%20-%20Summit%20finally%20beats%20Keytruda%20in%20global%20trial%20Enterprise+CID_7917bfa7c563a2d4036056f77112a104&utm_source=ENDPOINTS%20emails&utm_term=Biogen%20and%20METiS%20lipid%20nanoparticle%20deal%20mixed%20results%20for%20Novartis%20in%20skin%20disease",
+        "category": "Deals",
+        "side": "deal",
+        "url": "https://endpoints.news/biogen-and-metis-lnp-deal-mixed-results-for-novartis-in-skin-disease/?u=61dd93dd-d6ad-42ae-8a69-898f48a18950&s=email&c=79153abc-94db044f-e0819316&utm_medium=email&utm_campaign=2585%20-%20Summit%20finally%20beats%20Keytruda%20in%20global%20trial%20Enterprise&utm_content=2585%20-%20Summit%20finally%20beats%20Keytruda%20in%20global%20trial%20Enterprise+CID_7917bfa7c563a2d4036056f77112a104&utm_source=ENDPOINTS%20emails&utm_term=Biogen%20and%20METiS%20lipid%20nanoparticle%20deal%20mixed%20results%20for%20Novartis%20in%20skin%20disease",
+        "date": "2026-11-30",
+        "Upfront_parsed": null,
+        "Total Deal Value_parsed": {
+          "raw": "$500M",
+          "currency": "USD",
+          "musd": 500.0,
+          "musd_native": 500.0
+        },
+        "value_musd": 500.0,
+        "investors": []
+      },
       {
         "Date": "2026-11-25",
         "Buyer": "Schr\u00f6dinger",
@@ -2340,6 +2535,110 @@
     ],
     "Licensing": [
       {
+        "Date": "2026-12-08",
+        "Buyer": "Khora Therapeutics",
+        "Seller": "Lilly",
+        "Structure": "Licensing",
+        "Scope": "Global rights",
+        "Upfront": null,
+        "Total Deal Value": null,
+        "Modality": "Small molecule",
+        "Indication": "Oncology",
+        "Source": "Link",
+        "URL": "https://www.businesswire.com/news/home/20261208326947/en/Khora-Therapeutics-Secures-Worldwide-Rights-From-Lilly-to-Crelosidenib-a-Mutant-Selective-Covalent-Dual-IDH1IDH2-Inhibitor-for-IDH-Mutant-Cancers",
+        "category": "Licensing",
+        "side": "deal",
+        "url": "https://www.businesswire.com/news/home/20261208326947/en/Khora-Therapeutics-Secures-Worldwide-Rights-From-Lilly-to-Crelosidenib-a-Mutant-Selective-Covalent-Dual-IDH1IDH2-Inhibitor-for-IDH-Mutant-Cancers",
+        "date": "2026-12-08",
+        "Upfront_parsed": null,
+        "Total Deal Value_parsed": null,
+        "value_musd": null,
+        "investors": []
+      },
+      {
+        "Date": "2026-12-07",
+        "Buyer": "AbbVie",
+        "Seller": "Halozyme Therapeutics",
+        "Structure": "Licensing",
+        "Scope": "Global rights",
+        "Upfront": null,
+        "Total Deal Value": null,
+        "Modality": "Subcutaneous delivery",
+        "Indication": "Immunology",
+        "Source": "Link",
+        "URL": "https://www.prnewswire.com/news-releases/halozyme-announces-global-collaboration-and-license-agreement-with-abbvie-to-develop-subcutaneous-formulations-for-multiple-immunology-targets-using-its-enhanze-technology-302958429.html",
+        "category": "Licensing",
+        "side": "deal",
+        "url": "https://www.prnewswire.com/news-releases/halozyme-announces-global-collaboration-and-license-agreement-with-abbvie-to-develop-subcutaneous-formulations-for-multiple-immunology-targets-using-its-enhanze-technology-302958429.html",
+        "date": "2026-12-07",
+        "Upfront_parsed": null,
+        "Total Deal Value_parsed": null,
+        "value_musd": null,
+        "investors": []
+      },
+      {
+        "Date": "2026-12-02",
+        "Buyer": "Medison Pharma",
+        "Seller": "Cytokinetics",
+        "Structure": "Licensing",
+        "Scope": "Multiple territories",
+        "Upfront": "$100M",
+        "Total Deal Value": "$585M",
+        "Modality": "Small molecule",
+        "Indication": "Obstructive hypertrophic cardiomyopathy",
+        "Source": "Link",
+        "URL": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001061983/6aa78ca4-0c8a-464d-a64d-8e1f3aa0cebb.pdf",
+        "category": "Licensing",
+        "side": "deal",
+        "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001061983/6aa78ca4-0c8a-464d-a64d-8e1f3aa0cebb.pdf",
+        "date": "2026-12-02",
+        "Upfront_parsed": {
+          "raw": "$100M",
+          "currency": "USD",
+          "musd": 100.0,
+          "musd_native": 100.0
+        },
+        "Total Deal Value_parsed": {
+          "raw": "$585M",
+          "currency": "USD",
+          "musd": 585.0,
+          "musd_native": 585.0
+        },
+        "value_musd": 585.0,
+        "investors": []
+      },
+      {
+        "Date": "2026-11-30",
+        "Buyer": "Bravera Bio",
+        "Seller": "Tianguangshi Biotechnology",
+        "Structure": "Licensing",
+        "Scope": "Ex-China rights",
+        "Upfront": "$105M",
+        "Total Deal Value": "$1.195B",
+        "Modality": "Multispecific antibody",
+        "Indication": "Multiple myeloma",
+        "Source": "Link",
+        "URL": "https://mp.weixin.qq.com/s/t0qaY7alXMdkOcjYb7LkYg",
+        "category": "Licensing",
+        "side": "deal",
+        "url": "https://mp.weixin.qq.com/s/t0qaY7alXMdkOcjYb7LkYg",
+        "date": "2026-11-30",
+        "Upfront_parsed": {
+          "raw": "$105M",
+          "currency": "USD",
+          "musd": 105.0,
+          "musd_native": 105.0
+        },
+        "Total Deal Value_parsed": {
+          "raw": "$1.195B",
+          "currency": "USD",
+          "musd": 1195.0,
+          "musd_native": 1195.0
+        },
+        "value_musd": 1195.0,
+        "investors": []
+      },
+      {
         "Date": "2026-11-25",
         "Buyer": "Bayer",
         "Seller": "Hansoh Pharmaceutical",
@@ -4098,6 +4397,670 @@
       }
     ],
     "Fundraises": [
+      {
+        "Date": "2026-12-09",
+        "Company": "Amatica Health",
+        "Round": "Seed",
+        "Amount": "$3.7M",
+        "Modality": "AI dataset building",
+        "Indication": "Long COVID",
+        "Geography": "UK",
+        "Lead 1": "Mangrove",
+        "Lead 2": null,
+        "Investor 3": null,
+        "Investor 4": null,
+        "Investor 5": null,
+        "Investor 6": null,
+        "Investor 7": null,
+        "Investor 8": null,
+        "Investor 9": null,
+        "Investor 10": null,
+        "Source": "Link",
+        "URL": "https://www.businesswire.com/news/home/20261208130225/en/Patient-Founded-Biotech-Company-Amatica-Raises-%243.7-Million-to-End-Treatment-Roulette-for-Long-COVID-and-MECFS-Patients",
+        "category": "Fundraises",
+        "side": "raise",
+        "url": "https://www.businesswire.com/news/home/20261208130225/en/Patient-Founded-Biotech-Company-Amatica-Raises-%243.7-Million-to-End-Treatment-Roulette-for-Long-COVID-and-MECFS-Patients",
+        "date": "2026-12-09",
+        "Amount_parsed": {
+          "raw": "$3.7M",
+          "currency": "USD",
+          "musd": 3.7,
+          "musd_native": 3.7
+        },
+        "value_musd": 3.7,
+        "investors": [
+          {
+            "name": "Mangrove",
+            "lead": true
+          }
+        ]
+      },
+      {
+        "Date": "2026-12-09",
+        "Company": "Pheno Therapeutics",
+        "Round": "Series A",
+        "Amount": "$24M",
+        "Modality": "Small molecule",
+        "Indication": "Multiple sclerosis",
+        "Geography": "UK",
+        "Lead 1": null,
+        "Lead 2": null,
+        "Investor 3": "LifeArc Ventures",
+        "Investor 4": "Advent Life Sciences",
+        "Investor 5": null,
+        "Investor 6": null,
+        "Investor 7": null,
+        "Investor 8": null,
+        "Investor 9": null,
+        "Investor 10": null,
+        "Source": "Link",
+        "URL": "https://www.businesswire.com/news/home/20261209492612/en/Pheno-Therapeutics-Secures-%2424-Million-in-Series-A-First-Close-to-Advance-GPR17-Antagonist-Pipeline-for-the-Treatment-of-Neurological-Disease",
+        "category": "Fundraises",
+        "side": "raise",
+        "url": "https://www.businesswire.com/news/home/20261209492612/en/Pheno-Therapeutics-Secures-%2424-Million-in-Series-A-First-Close-to-Advance-GPR17-Antagonist-Pipeline-for-the-Treatment-of-Neurological-Disease",
+        "date": "2026-12-09",
+        "Amount_parsed": {
+          "raw": "$24M",
+          "currency": "USD",
+          "musd": 24.0,
+          "musd_native": 24.0
+        },
+        "value_musd": 24.0,
+        "investors": [
+          {
+            "name": "LifeArc Ventures",
+            "lead": false
+          },
+          {
+            "name": "Advent Life Sciences",
+            "lead": false
+          }
+        ]
+      },
+      {
+        "Date": "2026-12-09",
+        "Company": "Source Bio",
+        "Round": "Multiple",
+        "Amount": "$38M",
+        "Modality": "Gene therapy",
+        "Indication": "MASH",
+        "Geography": "US",
+        "Lead 1": "Playground Global",
+        "Lead 2": null,
+        "Investor 3": "Engine Ventures",
+        "Investor 4": "Others (not disclosed)",
+        "Investor 5": null,
+        "Investor 6": null,
+        "Investor 7": null,
+        "Investor 8": null,
+        "Investor 9": null,
+        "Investor 10": null,
+        "Source": "Link",
+        "URL": "https://endpoints.news/source-bio-raises-38m-to-reverse-liver-fibrosis-with-gene-therapy/?u=61dd93dd-d6ad-42ae-8a69-898f48a18950&s=email&c=ead60ced-579dc2d6-23c7558f&utm_medium=email&utm_campaign=1299%20-%20Roche%20to%20buy%20an%20MS%20biotech%20Enterprise&utm_content=1299%20-%20Roche%20to%20buy%20an%20MS%20biotech%20Enterprise+CID_65f179e5f685efee4db74bd2e97ae242&utm_source=ENDPOINTS%20emails&utm_term=Source%20Bio%20launches%20with%2038M%20to%20treat%20liver%20fibrosis%20with%20gene%20therapy",
+        "category": "Fundraises",
+        "side": "raise",
+        "url": "https://endpoints.news/source-bio-raises-38m-to-reverse-liver-fibrosis-with-gene-therapy/?u=61dd93dd-d6ad-42ae-8a69-898f48a18950&s=email&c=ead60ced-579dc2d6-23c7558f&utm_medium=email&utm_campaign=1299%20-%20Roche%20to%20buy%20an%20MS%20biotech%20Enterprise&utm_content=1299%20-%20Roche%20to%20buy%20an%20MS%20biotech%20Enterprise+CID_65f179e5f685efee4db74bd2e97ae242&utm_source=ENDPOINTS%20emails&utm_term=Source%20Bio%20launches%20with%2038M%20to%20treat%20liver%20fibrosis%20with%20gene%20therapy",
+        "date": "2026-12-09",
+        "Amount_parsed": {
+          "raw": "$38M",
+          "currency": "USD",
+          "musd": 38.0,
+          "musd_native": 38.0
+        },
+        "value_musd": 38.0,
+        "investors": [
+          {
+            "name": "Playground Global",
+            "lead": true
+          },
+          {
+            "name": "Engine Ventures",
+            "lead": false
+          }
+        ]
+      },
+      {
+        "Date": "2026-12-09",
+        "Company": "Enara Bio",
+        "Round": "Series C",
+        "Amount": "$117M",
+        "Modality": "T cell engagers",
+        "Indication": "Solid tumor",
+        "Geography": "UK",
+        "Lead 1": null,
+        "Lead 2": null,
+        "Investor 3": "Novartis Ventures",
+        "Investor 4": "Pfizer Ventures",
+        "Investor 5": "Merck KGaA Ventures",
+        "Investor 6": "Angelini",
+        "Investor 7": "Schroders Capital",
+        "Investor 8": "RA Capital Management",
+        "Investor 9": "Samsara BioCapital",
+        "Investor 10": "SV Health Investors",
+        "Source": "Link",
+        "URL": "https://endpoints.news/uk-biotech-enara-lands-117m-for-t-cell-engagers/?u=61dd93dd-d6ad-42ae-8a69-898f48a18950&s=email&c=ead60ced-579dc2d6-23c7558f&utm_medium=email&utm_campaign=1299%20-%20Roche%20to%20buy%20an%20MS%20biotech%20Enterprise&utm_content=1299%20-%20Roche%20to%20buy%20an%20MS%20biotech%20Enterprise+CID_65f179e5f685efee4db74bd2e97ae242&utm_source=ENDPOINTS%20emails&utm_term=UK%20biotech%20Enara%20lands%20117M%20for%20T%20cell%20engagers",
+        "category": "Fundraises",
+        "side": "raise",
+        "url": "https://endpoints.news/uk-biotech-enara-lands-117m-for-t-cell-engagers/?u=61dd93dd-d6ad-42ae-8a69-898f48a18950&s=email&c=ead60ced-579dc2d6-23c7558f&utm_medium=email&utm_campaign=1299%20-%20Roche%20to%20buy%20an%20MS%20biotech%20Enterprise&utm_content=1299%20-%20Roche%20to%20buy%20an%20MS%20biotech%20Enterprise+CID_65f179e5f685efee4db74bd2e97ae242&utm_source=ENDPOINTS%20emails&utm_term=UK%20biotech%20Enara%20lands%20117M%20for%20T%20cell%20engagers",
+        "date": "2026-12-09",
+        "Amount_parsed": {
+          "raw": "$117M",
+          "currency": "USD",
+          "musd": 117.0,
+          "musd_native": 117.0
+        },
+        "value_musd": 117.0,
+        "investors": [
+          {
+            "name": "Novartis Ventures",
+            "lead": false
+          },
+          {
+            "name": "Pfizer Ventures",
+            "lead": false
+          },
+          {
+            "name": "Merck KGaA Ventures",
+            "lead": false
+          },
+          {
+            "name": "Angelini",
+            "lead": false
+          },
+          {
+            "name": "Schroders Capital",
+            "lead": false
+          },
+          {
+            "name": "RA Capital",
+            "lead": false
+          },
+          {
+            "name": "Samsara BioCapital",
+            "lead": false
+          },
+          {
+            "name": "SV Health Investors",
+            "lead": false
+          }
+        ]
+      },
+      {
+        "Date": "2026-12-08",
+        "Company": "Fortitude Biomedicines",
+        "Round": "Series A",
+        "Amount": "$37M",
+        "Modality": "ADC",
+        "Indication": "Autoimmune disease",
+        "Geography": "US",
+        "Lead 1": "True Light",
+        "Lead 2": null,
+        "Investor 3": "SBP Leading Fund",
+        "Investor 4": "TTM Capital",
+        "Investor 5": "K2 Bio Partners",
+        "Investor 6": "Shanghai Healthcare Angel Capital",
+        "Investor 7": "Elikon Venture",
+        "Investor 8": "Unicorn Capital Partners",
+        "Investor 9": "Everjoy Fortune",
+        "Investor 10": null,
+        "Source": "Link",
+        "URL": "https://www.businesswire.com/news/home/20261208724352/en/Fortitude-Biomedicines-Secures-Series-A-and-Increases-Total-Financing-to-%2450M-to-Advance-Lead-Programs-Toward-the-Clinic",
+        "category": "Fundraises",
+        "side": "raise",
+        "url": "https://www.businesswire.com/news/home/20261208724352/en/Fortitude-Biomedicines-Secures-Series-A-and-Increases-Total-Financing-to-%2450M-to-Advance-Lead-Programs-Toward-the-Clinic",
+        "date": "2026-12-08",
+        "Amount_parsed": {
+          "raw": "$37M",
+          "currency": "USD",
+          "musd": 37.0,
+          "musd_native": 37.0
+        },
+        "value_musd": 37.0,
+        "investors": [
+          {
+            "name": "True Light",
+            "lead": true
+          },
+          {
+            "name": "SBP Leading Fund",
+            "lead": false
+          },
+          {
+            "name": "TTM Capital",
+            "lead": false
+          },
+          {
+            "name": "K2 Bio Partners",
+            "lead": false
+          },
+          {
+            "name": "Shanghai Healthcare Angel Capital",
+            "lead": false
+          },
+          {
+            "name": "Elikon Venture",
+            "lead": false
+          },
+          {
+            "name": "Unicorn Capital Partners",
+            "lead": false
+          },
+          {
+            "name": "Everjoy Fortune",
+            "lead": false
+          }
+        ]
+      },
+      {
+        "Date": "2026-12-08",
+        "Company": "Vivace Therapeutics",
+        "Round": "Series E",
+        "Amount": "$140M",
+        "Modality": "Small molecule",
+        "Indication": "Mesothelioma",
+        "Geography": "US",
+        "Lead 1": "Frazier Life Sciences",
+        "Lead 2": null,
+        "Investor 3": "RA Capital Management",
+        "Investor 4": "Canaan",
+        "Investor 5": "Novo Holdings",
+        "Investor 6": "HBM Healthcare Investments",
+        "Investor 7": null,
+        "Investor 8": null,
+        "Investor 9": null,
+        "Investor 10": null,
+        "Source": "Link",
+        "URL": "https://endpoints.news/vivace-raises-140m-to-fund-late-stage-trials-of-mesothelioma-drug/?u=61dd93dd-d6ad-42ae-8a69-898f48a18950&s=email&c=79153abc-036ef1a5-773466fc&utm_medium=email&utm_campaign=2591%20-%20Vivace%20raises%20140M%20for%20mesothelioma%20Enterprise&utm_content=2591%20-%20Vivace%20raises%20140M%20for%20mesothelioma%20Enterprise+CID_ba2445cc7333bc5f8b5cf96f1c131530&utm_source=ENDPOINTS%20emails&utm_term=Vivace%20raises%20140M%20to%20fund%20late-stage%20trials%20of%20mesothelioma%20drug",
+        "category": "Fundraises",
+        "side": "raise",
+        "url": "https://endpoints.news/vivace-raises-140m-to-fund-late-stage-trials-of-mesothelioma-drug/?u=61dd93dd-d6ad-42ae-8a69-898f48a18950&s=email&c=79153abc-036ef1a5-773466fc&utm_medium=email&utm_campaign=2591%20-%20Vivace%20raises%20140M%20for%20mesothelioma%20Enterprise&utm_content=2591%20-%20Vivace%20raises%20140M%20for%20mesothelioma%20Enterprise+CID_ba2445cc7333bc5f8b5cf96f1c131530&utm_source=ENDPOINTS%20emails&utm_term=Vivace%20raises%20140M%20to%20fund%20late-stage%20trials%20of%20mesothelioma%20drug",
+        "date": "2026-12-08",
+        "Amount_parsed": {
+          "raw": "$140M",
+          "currency": "USD",
+          "musd": 140.0,
+          "musd_native": 140.0
+        },
+        "value_musd": 140.0,
+        "investors": [
+          {
+            "name": "Frazier Life Sciences",
+            "lead": true
+          },
+          {
+            "name": "RA Capital",
+            "lead": false
+          },
+          {
+            "name": "Canaan",
+            "lead": false
+          },
+          {
+            "name": "Novo Holdings",
+            "lead": false
+          },
+          {
+            "name": "HBM Healthcare Investments",
+            "lead": false
+          }
+        ]
+      },
+      {
+        "Date": "2026-12-08",
+        "Company": "Epana",
+        "Round": null,
+        "Amount": "$118M",
+        "Modality": "AI drug discovery",
+        "Indication": "Immunology",
+        "Geography": "US",
+        "Lead 1": "Dimension Capital",
+        "Lead 2": "Perceptive Advisors",
+        "Investor 3": "Hummingbird Ventures",
+        "Investor 4": "Lilly",
+        "Investor 5": "Others (not disclosed)",
+        "Investor 6": null,
+        "Investor 7": null,
+        "Investor 8": null,
+        "Investor 9": null,
+        "Investor 10": null,
+        "Source": "Link",
+        "URL": "https://endpoints.news/epana-launches-with-118m-to-develop-precision-immunology-therapies-with-ai/?u=61dd93dd-d6ad-42ae-8a69-898f48a18950&s=email&c=ead60ced-bb34e442-cf6e731b&utm_medium=email&utm_campaign=1298%20-%20Why%20Lilly%20is%20branching%20out%20Cogent%20stumbles%20on%20REMS%20mandate%20Enterprise&utm_content=1298%20-%20Why%20Lilly%20is%20branching%20out%20Cogent%20stumbles%20on%20REMS%20mandate%20Enterprise+CID_f6eedbb707483fb8d2ef33792b5a0bdf&utm_source=ENDPOINTS%20emails&utm_term=Epana%20launches%20with%20118M%20to%20develop%20precision%20immunology%20therapies%20with%20AI",
+        "category": "Fundraises",
+        "side": "raise",
+        "url": "https://endpoints.news/epana-launches-with-118m-to-develop-precision-immunology-therapies-with-ai/?u=61dd93dd-d6ad-42ae-8a69-898f48a18950&s=email&c=ead60ced-bb34e442-cf6e731b&utm_medium=email&utm_campaign=1298%20-%20Why%20Lilly%20is%20branching%20out%20Cogent%20stumbles%20on%20REMS%20mandate%20Enterprise&utm_content=1298%20-%20Why%20Lilly%20is%20branching%20out%20Cogent%20stumbles%20on%20REMS%20mandate%20Enterprise+CID_f6eedbb707483fb8d2ef33792b5a0bdf&utm_source=ENDPOINTS%20emails&utm_term=Epana%20launches%20with%20118M%20to%20develop%20precision%20immunology%20therapies%20with%20AI",
+        "date": "2026-12-08",
+        "Amount_parsed": {
+          "raw": "$118M",
+          "currency": "USD",
+          "musd": 118.0,
+          "musd_native": 118.0
+        },
+        "value_musd": 118.0,
+        "investors": [
+          {
+            "name": "Dimension Capital",
+            "lead": true
+          },
+          {
+            "name": "Perceptive Advisors",
+            "lead": true
+          },
+          {
+            "name": "Hummingbird Ventures",
+            "lead": false
+          },
+          {
+            "name": "Lilly",
+            "lead": false
+          }
+        ]
+      },
+      {
+        "Date": "2026-12-07",
+        "Company": "Georgiamune",
+        "Round": "Series B",
+        "Amount": "$95M",
+        "Modality": "Multiple",
+        "Indication": "Oncology",
+        "Geography": "US",
+        "Lead 1": "Johnson & Johnson",
+        "Lead 2": "Mubadala Capital",
+        "Investor 3": "General Catalyst",
+        "Investor 4": "The Parker Institute",
+        "Investor 5": "Catalio Capital Management",
+        "Investor 6": "Blackbird BioVentures",
+        "Investor 7": "Alexandria Venture Investments",
+        "Investor 8": "Prevail Venture Capital",
+        "Investor 9": "Others (not disclosed)",
+        "Investor 10": null,
+        "Source": "Link",
+        "URL": "https://www.businesswire.com/news/home/20261207760305/en/Georgiamune-Announces-%2495-Million-Series-B-Financing-to-Advance-First-in-Class-Immunotherapies",
+        "category": "Fundraises",
+        "side": "raise",
+        "url": "https://www.businesswire.com/news/home/20261207760305/en/Georgiamune-Announces-%2495-Million-Series-B-Financing-to-Advance-First-in-Class-Immunotherapies",
+        "date": "2026-12-07",
+        "Amount_parsed": {
+          "raw": "$95M",
+          "currency": "USD",
+          "musd": 95.0,
+          "musd_native": 95.0
+        },
+        "value_musd": 95.0,
+        "investors": [
+          {
+            "name": "Johnson & Johnson",
+            "lead": true
+          },
+          {
+            "name": "Mubadala Capital",
+            "lead": true
+          },
+          {
+            "name": "General Catalyst",
+            "lead": false
+          },
+          {
+            "name": "The Parker Institute",
+            "lead": false
+          },
+          {
+            "name": "Catalio Capital Management",
+            "lead": false
+          },
+          {
+            "name": "Blackbird BioVentures",
+            "lead": false
+          },
+          {
+            "name": "Alexandria Venture Investments",
+            "lead": false
+          },
+          {
+            "name": "Prevail Venture Capital",
+            "lead": false
+          }
+        ]
+      },
+      {
+        "Date": "2026-12-03",
+        "Company": "JeYou Pharma",
+        "Round": "Series B",
+        "Amount": "$255M",
+        "Modality": "Monoclonal antibody",
+        "Indication": "Nephrology",
+        "Geography": "China",
+        "Lead 1": "Vivo Capital",
+        "Lead 2": null,
+        "Investor 3": "China Life Equity Investment",
+        "Investor 4": "Guotai Haitong",
+        "Investor 5": "Wuxi Capital Group",
+        "Investor 6": "Real Power Capital",
+        "Investor 7": "Shanghai State - Capital Investment Leading Private Equity Fund",
+        "Investor 8": "Wuxi Industrial Investment Holding",
+        "Investor 9": "GF Xinde Investment",
+        "Investor 10": "GT Capital",
+        "Source": "Link",
+        "URL": "https://www.jeyoupharma.com/en/news_page/27.html",
+        "category": "Fundraises",
+        "side": "raise",
+        "url": "https://www.jeyoupharma.com/en/news_page/27.html",
+        "date": "2026-12-03",
+        "Amount_parsed": {
+          "raw": "$255M",
+          "currency": "USD",
+          "musd": 255.0,
+          "musd_native": 255.0
+        },
+        "value_musd": 255.0,
+        "investors": [
+          {
+            "name": "Vivo Capital",
+            "lead": true
+          },
+          {
+            "name": "China Life Equity Investment",
+            "lead": false
+          },
+          {
+            "name": "Guotai Haitong",
+            "lead": false
+          },
+          {
+            "name": "Wuxi Capital Group",
+            "lead": false
+          },
+          {
+            "name": "Real Power Capital",
+            "lead": false
+          },
+          {
+            "name": "Shanghai State - Capital Investment Leading Private Equity Fund",
+            "lead": false
+          },
+          {
+            "name": "Wuxi Industrial Investment Holding",
+            "lead": false
+          },
+          {
+            "name": "GF Xinde Investment",
+            "lead": false
+          },
+          {
+            "name": "GT Capital",
+            "lead": false
+          }
+        ]
+      },
+      {
+        "Date": "2026-12-02",
+        "Company": "Alterome",
+        "Round": "Series C",
+        "Amount": "$140M",
+        "Modality": "Small molecule",
+        "Indication": "Colorectal cancer",
+        "Geography": "US",
+        "Lead 1": null,
+        "Lead 2": null,
+        "Investor 3": "Boxer Capital Management",
+        "Investor 4": "GS Life Sciences",
+        "Investor 5": "Nextech",
+        "Investor 6": "Deerfield Management",
+        "Investor 7": "OrbiMed",
+        "Investor 8": "Canaan",
+        "Investor 9": null,
+        "Investor 10": null,
+        "Source": "Link",
+        "URL": "https://endpoints.news/alterome-lines-up-140m-series-c-as-kras-momentum-builds/?u=61dd93dd-d6ad-42ae-8a69-898f48a18950&s=email&c=ead60ced-24bd5af9-50e7cda0&utm_medium=email&utm_campaign=1294%20-%20Megarounds%20for%20two%20biotechs%20Enterprise&utm_content=1294%20-%20Megarounds%20for%20two%20biotechs%20Enterprise+CID_0cea241cea8e7843252b7f2d8dd814f8&utm_source=ENDPOINTS%20emails&utm_term=Alterome%20lines%20up%20140M%20Series%20C%20as%20KRAS%20momentum%20builds",
+        "category": "Fundraises",
+        "side": "raise",
+        "url": "https://endpoints.news/alterome-lines-up-140m-series-c-as-kras-momentum-builds/?u=61dd93dd-d6ad-42ae-8a69-898f48a18950&s=email&c=ead60ced-24bd5af9-50e7cda0&utm_medium=email&utm_campaign=1294%20-%20Megarounds%20for%20two%20biotechs%20Enterprise&utm_content=1294%20-%20Megarounds%20for%20two%20biotechs%20Enterprise+CID_0cea241cea8e7843252b7f2d8dd814f8&utm_source=ENDPOINTS%20emails&utm_term=Alterome%20lines%20up%20140M%20Series%20C%20as%20KRAS%20momentum%20builds",
+        "date": "2026-12-02",
+        "Amount_parsed": {
+          "raw": "$140M",
+          "currency": "USD",
+          "musd": 140.0,
+          "musd_native": 140.0
+        },
+        "value_musd": 140.0,
+        "investors": [
+          {
+            "name": "Boxer Capital Management",
+            "lead": false
+          },
+          {
+            "name": "GS Life Sciences",
+            "lead": false
+          },
+          {
+            "name": "Nextech",
+            "lead": false
+          },
+          {
+            "name": "Deerfield Management",
+            "lead": false
+          },
+          {
+            "name": "OrbiMed",
+            "lead": false
+          },
+          {
+            "name": "Canaan",
+            "lead": false
+          }
+        ]
+      },
+      {
+        "Date": "2026-12-02",
+        "Company": "CatalYm",
+        "Round": "Series E",
+        "Amount": "$153M",
+        "Modality": "Monoclonal antibody",
+        "Indication": "Cancer cachexia",
+        "Geography": "Germany",
+        "Lead 1": "Pacific Bridge NY",
+        "Lead 2": "Gilde Healthcare",
+        "Investor 3": "Forbion",
+        "Investor 4": "Athos-KG",
+        "Investor 5": "Kos Biotechnology Partners",
+        "Investor 6": "Omega Funds",
+        "Investor 7": "Jeito Capital",
+        "Investor 8": "Novartis Ventures",
+        "Investor 9": null,
+        "Investor 10": null,
+        "Source": "Link",
+        "URL": "https://endpoints.news/catalym-collects-153m-for-cancer-cachexia-competition-with-pfizer/?u=61dd93dd-d6ad-42ae-8a69-898f48a18950&s=email&c=ead60ced-24bd5af9-50e7cda0&utm_medium=email&utm_campaign=1294%20-%20Megarounds%20for%20two%20biotechs%20Enterprise&utm_content=1294%20-%20Megarounds%20for%20two%20biotechs%20Enterprise+CID_0cea241cea8e7843252b7f2d8dd814f8&utm_source=ENDPOINTS%20emails&utm_term=CatalYm%20collects%20153M%20for%20cancer%20cachexia%20competition%20with%20Pfizer",
+        "category": "Fundraises",
+        "side": "raise",
+        "url": "https://endpoints.news/catalym-collects-153m-for-cancer-cachexia-competition-with-pfizer/?u=61dd93dd-d6ad-42ae-8a69-898f48a18950&s=email&c=ead60ced-24bd5af9-50e7cda0&utm_medium=email&utm_campaign=1294%20-%20Megarounds%20for%20two%20biotechs%20Enterprise&utm_content=1294%20-%20Megarounds%20for%20two%20biotechs%20Enterprise+CID_0cea241cea8e7843252b7f2d8dd814f8&utm_source=ENDPOINTS%20emails&utm_term=CatalYm%20collects%20153M%20for%20cancer%20cachexia%20competition%20with%20Pfizer",
+        "date": "2026-12-02",
+        "Amount_parsed": {
+          "raw": "$153M",
+          "currency": "USD",
+          "musd": 153.0,
+          "musd_native": 153.0
+        },
+        "value_musd": 153.0,
+        "investors": [
+          {
+            "name": "Pacific Bridge NY",
+            "lead": true
+          },
+          {
+            "name": "Gilde Healthcare",
+            "lead": true
+          },
+          {
+            "name": "Forbion",
+            "lead": false
+          },
+          {
+            "name": "Athos-KG",
+            "lead": false
+          },
+          {
+            "name": "Kos Biotechnology Partners",
+            "lead": false
+          },
+          {
+            "name": "Omega Funds",
+            "lead": false
+          },
+          {
+            "name": "Jeito Capital",
+            "lead": false
+          },
+          {
+            "name": "Novartis Ventures",
+            "lead": false
+          }
+        ]
+      },
+      {
+        "Date": "2026-11-30",
+        "Company": "Allink Biotherapeutics",
+        "Round": "Series B",
+        "Amount": "$70M",
+        "Modality": "ADC",
+        "Indication": "Solid tumor",
+        "Geography": "China",
+        "Lead 1": "SDIC Unity Capital",
+        "Lead 2": null,
+        "Investor 3": "Huagai Capital",
+        "Investor 4": "TEDAVC",
+        "Investor 5": "Others (not disclosed)",
+        "Investor 6": null,
+        "Investor 7": null,
+        "Investor 8": null,
+        "Investor 9": null,
+        "Investor 10": null,
+        "Source": "Link",
+        "URL": "https://www.prnewswire.com/news-releases/allink-biotherapeutics-raises-over-70-million-in-series-b-financing-to-accelerate-clinical-development-of-lead-adc-programs-and-advance-next-generation-technology-platforms-302952581.html",
+        "category": "Fundraises",
+        "side": "raise",
+        "url": "https://www.prnewswire.com/news-releases/allink-biotherapeutics-raises-over-70-million-in-series-b-financing-to-accelerate-clinical-development-of-lead-adc-programs-and-advance-next-generation-technology-platforms-302952581.html",
+        "date": "2026-11-30",
+        "Amount_parsed": {
+          "raw": "$70M",
+          "currency": "USD",
+          "musd": 70.0,
+          "musd_native": 70.0
+        },
+        "value_musd": 70.0,
+        "investors": [
+          {
+            "name": "SDIC Unity Capital",
+            "lead": true
+          },
+          {
+            "name": "Huagai Capital",
+            "lead": false
+          },
+          {
+            "name": "TEDAVC",
+            "lead": false
+          }
+        ]
+      },
       {
         "Date": "2026-11-25",
         "Company": "CirCode Biomed",
@@ -8701,39 +9664,6 @@
         ]
       },
       {
-        "Date": "2026-08-19",
-        "Company": "Georgiamune",
-        "Round": null,
-        "Amount": "$92.7M",
-        "Modality": "Monoclonal antibody",
-        "Indication": "Oncology",
-        "Geography": null,
-        "Lead 1": null,
-        "Lead 2": null,
-        "Investor 3": null,
-        "Investor 4": null,
-        "Investor 5": null,
-        "Investor 6": null,
-        "Investor 7": null,
-        "Investor 8": null,
-        "Investor 9": null,
-        "Investor 10": null,
-        "Source": "Link",
-        "URL": "https://www.sec.gov/Archives/edgar/data/2148230/000090514826003774/xslFormDX01/primary_doc.xml",
-        "category": "Fundraises",
-        "side": "raise",
-        "url": "https://www.sec.gov/Archives/edgar/data/2148230/000090514826003774/xslFormDX01/primary_doc.xml",
-        "date": "2026-08-19",
-        "Amount_parsed": {
-          "raw": "$92.7M",
-          "currency": "USD",
-          "musd": 92.7,
-          "musd_native": 92.7
-        },
-        "value_musd": 92.7,
-        "investors": []
-      },
-      {
         "Date": "2026-08-17",
         "Company": "Leal Therapeutics",
         "Round": "Series A Extension",
@@ -12755,6 +13685,518 @@
     ]
   },
   "investors": [
+    {
+      "category": "Fundraises",
+      "date": "2026-12-09",
+      "company": "Amatica Health",
+      "value_musd": 3.7,
+      "name": "Mangrove",
+      "lead": true
+    },
+    {
+      "category": "Fundraises",
+      "date": "2026-12-09",
+      "company": "Pheno Therapeutics",
+      "value_musd": 24.0,
+      "name": "LifeArc Ventures",
+      "lead": false
+    },
+    {
+      "category": "Fundraises",
+      "date": "2026-12-09",
+      "company": "Pheno Therapeutics",
+      "value_musd": 24.0,
+      "name": "Advent Life Sciences",
+      "lead": false
+    },
+    {
+      "category": "Fundraises",
+      "date": "2026-12-09",
+      "company": "Source Bio",
+      "value_musd": 38.0,
+      "name": "Playground Global",
+      "lead": true
+    },
+    {
+      "category": "Fundraises",
+      "date": "2026-12-09",
+      "company": "Source Bio",
+      "value_musd": 38.0,
+      "name": "Engine Ventures",
+      "lead": false
+    },
+    {
+      "category": "Fundraises",
+      "date": "2026-12-09",
+      "company": "Enara Bio",
+      "value_musd": 117.0,
+      "name": "Novartis Ventures",
+      "lead": false
+    },
+    {
+      "category": "Fundraises",
+      "date": "2026-12-09",
+      "company": "Enara Bio",
+      "value_musd": 117.0,
+      "name": "Pfizer Ventures",
+      "lead": false
+    },
+    {
+      "category": "Fundraises",
+      "date": "2026-12-09",
+      "company": "Enara Bio",
+      "value_musd": 117.0,
+      "name": "Merck KGaA Ventures",
+      "lead": false
+    },
+    {
+      "category": "Fundraises",
+      "date": "2026-12-09",
+      "company": "Enara Bio",
+      "value_musd": 117.0,
+      "name": "Angelini",
+      "lead": false
+    },
+    {
+      "category": "Fundraises",
+      "date": "2026-12-09",
+      "company": "Enara Bio",
+      "value_musd": 117.0,
+      "name": "Schroders Capital",
+      "lead": false
+    },
+    {
+      "category": "Fundraises",
+      "date": "2026-12-09",
+      "company": "Enara Bio",
+      "value_musd": 117.0,
+      "name": "RA Capital",
+      "lead": false
+    },
+    {
+      "category": "Fundraises",
+      "date": "2026-12-09",
+      "company": "Enara Bio",
+      "value_musd": 117.0,
+      "name": "Samsara BioCapital",
+      "lead": false
+    },
+    {
+      "category": "Fundraises",
+      "date": "2026-12-09",
+      "company": "Enara Bio",
+      "value_musd": 117.0,
+      "name": "SV Health Investors",
+      "lead": false
+    },
+    {
+      "category": "Fundraises",
+      "date": "2026-12-08",
+      "company": "Fortitude Biomedicines",
+      "value_musd": 37.0,
+      "name": "True Light",
+      "lead": true
+    },
+    {
+      "category": "Fundraises",
+      "date": "2026-12-08",
+      "company": "Fortitude Biomedicines",
+      "value_musd": 37.0,
+      "name": "SBP Leading Fund",
+      "lead": false
+    },
+    {
+      "category": "Fundraises",
+      "date": "2026-12-08",
+      "company": "Fortitude Biomedicines",
+      "value_musd": 37.0,
+      "name": "TTM Capital",
+      "lead": false
+    },
+    {
+      "category": "Fundraises",
+      "date": "2026-12-08",
+      "company": "Fortitude Biomedicines",
+      "value_musd": 37.0,
+      "name": "K2 Bio Partners",
+      "lead": false
+    },
+    {
+      "category": "Fundraises",
+      "date": "2026-12-08",
+      "company": "Fortitude Biomedicines",
+      "value_musd": 37.0,
+      "name": "Shanghai Healthcare Angel Capital",
+      "lead": false
+    },
+    {
+      "category": "Fundraises",
+      "date": "2026-12-08",
+      "company": "Fortitude Biomedicines",
+      "value_musd": 37.0,
+      "name": "Elikon Venture",
+      "lead": false
+    },
+    {
+      "category": "Fundraises",
+      "date": "2026-12-08",
+      "company": "Fortitude Biomedicines",
+      "value_musd": 37.0,
+      "name": "Unicorn Capital Partners",
+      "lead": false
+    },
+    {
+      "category": "Fundraises",
+      "date": "2026-12-08",
+      "company": "Fortitude Biomedicines",
+      "value_musd": 37.0,
+      "name": "Everjoy Fortune",
+      "lead": false
+    },
+    {
+      "category": "Fundraises",
+      "date": "2026-12-08",
+      "company": "Vivace Therapeutics",
+      "value_musd": 140.0,
+      "name": "Frazier Life Sciences",
+      "lead": true
+    },
+    {
+      "category": "Fundraises",
+      "date": "2026-12-08",
+      "company": "Vivace Therapeutics",
+      "value_musd": 140.0,
+      "name": "RA Capital",
+      "lead": false
+    },
+    {
+      "category": "Fundraises",
+      "date": "2026-12-08",
+      "company": "Vivace Therapeutics",
+      "value_musd": 140.0,
+      "name": "Canaan",
+      "lead": false
+    },
+    {
+      "category": "Fundraises",
+      "date": "2026-12-08",
+      "company": "Vivace Therapeutics",
+      "value_musd": 140.0,
+      "name": "Novo Holdings",
+      "lead": false
+    },
+    {
+      "category": "Fundraises",
+      "date": "2026-12-08",
+      "company": "Vivace Therapeutics",
+      "value_musd": 140.0,
+      "name": "HBM Healthcare Investments",
+      "lead": false
+    },
+    {
+      "category": "Fundraises",
+      "date": "2026-12-08",
+      "company": "Epana",
+      "value_musd": 118.0,
+      "name": "Dimension Capital",
+      "lead": true
+    },
+    {
+      "category": "Fundraises",
+      "date": "2026-12-08",
+      "company": "Epana",
+      "value_musd": 118.0,
+      "name": "Perceptive Advisors",
+      "lead": true
+    },
+    {
+      "category": "Fundraises",
+      "date": "2026-12-08",
+      "company": "Epana",
+      "value_musd": 118.0,
+      "name": "Hummingbird Ventures",
+      "lead": false
+    },
+    {
+      "category": "Fundraises",
+      "date": "2026-12-08",
+      "company": "Epana",
+      "value_musd": 118.0,
+      "name": "Lilly",
+      "lead": false
+    },
+    {
+      "category": "Fundraises",
+      "date": "2026-12-07",
+      "company": "Georgiamune",
+      "value_musd": 95.0,
+      "name": "Johnson & Johnson",
+      "lead": true
+    },
+    {
+      "category": "Fundraises",
+      "date": "2026-12-07",
+      "company": "Georgiamune",
+      "value_musd": 95.0,
+      "name": "Mubadala Capital",
+      "lead": true
+    },
+    {
+      "category": "Fundraises",
+      "date": "2026-12-07",
+      "company": "Georgiamune",
+      "value_musd": 95.0,
+      "name": "General Catalyst",
+      "lead": false
+    },
+    {
+      "category": "Fundraises",
+      "date": "2026-12-07",
+      "company": "Georgiamune",
+      "value_musd": 95.0,
+      "name": "The Parker Institute",
+      "lead": false
+    },
+    {
+      "category": "Fundraises",
+      "date": "2026-12-07",
+      "company": "Georgiamune",
+      "value_musd": 95.0,
+      "name": "Catalio Capital Management",
+      "lead": false
+    },
+    {
+      "category": "Fundraises",
+      "date": "2026-12-07",
+      "company": "Georgiamune",
+      "value_musd": 95.0,
+      "name": "Blackbird BioVentures",
+      "lead": false
+    },
+    {
+      "category": "Fundraises",
+      "date": "2026-12-07",
+      "company": "Georgiamune",
+      "value_musd": 95.0,
+      "name": "Alexandria Venture Investments",
+      "lead": false
+    },
+    {
+      "category": "Fundraises",
+      "date": "2026-12-07",
+      "company": "Georgiamune",
+      "value_musd": 95.0,
+      "name": "Prevail Venture Capital",
+      "lead": false
+    },
+    {
+      "category": "Fundraises",
+      "date": "2026-12-03",
+      "company": "JeYou Pharma",
+      "value_musd": 255.0,
+      "name": "Vivo Capital",
+      "lead": true
+    },
+    {
+      "category": "Fundraises",
+      "date": "2026-12-03",
+      "company": "JeYou Pharma",
+      "value_musd": 255.0,
+      "name": "China Life Equity Investment",
+      "lead": false
+    },
+    {
+      "category": "Fundraises",
+      "date": "2026-12-03",
+      "company": "JeYou Pharma",
+      "value_musd": 255.0,
+      "name": "Guotai Haitong",
+      "lead": false
+    },
+    {
+      "category": "Fundraises",
+      "date": "2026-12-03",
+      "company": "JeYou Pharma",
+      "value_musd": 255.0,
+      "name": "Wuxi Capital Group",
+      "lead": false
+    },
+    {
+      "category": "Fundraises",
+      "date": "2026-12-03",
+      "company": "JeYou Pharma",
+      "value_musd": 255.0,
+      "name": "Real Power Capital",
+      "lead": false
+    },
+    {
+      "category": "Fundraises",
+      "date": "2026-12-03",
+      "company": "JeYou Pharma",
+      "value_musd": 255.0,
+      "name": "Shanghai State - Capital Investment Leading Private Equity Fund",
+      "lead": false
+    },
+    {
+      "category": "Fundraises",
+      "date": "2026-12-03",
+      "company": "JeYou Pharma",
+      "value_musd": 255.0,
+      "name": "Wuxi Industrial Investment Holding",
+      "lead": false
+    },
+    {
+      "category": "Fundraises",
+      "date": "2026-12-03",
+      "company": "JeYou Pharma",
+      "value_musd": 255.0,
+      "name": "GF Xinde Investment",
+      "lead": false
+    },
+    {
+      "category": "Fundraises",
+      "date": "2026-12-03",
+      "company": "JeYou Pharma",
+      "value_musd": 255.0,
+      "name": "GT Capital",
+      "lead": false
+    },
+    {
+      "category": "Fundraises",
+      "date": "2026-12-02",
+      "company": "Alterome",
+      "value_musd": 140.0,
+      "name": "Boxer Capital Management",
+      "lead": false
+    },
+    {
+      "category": "Fundraises",
+      "date": "2026-12-02",
+      "company": "Alterome",
+      "value_musd": 140.0,
+      "name": "GS Life Sciences",
+      "lead": false
+    },
+    {
+      "category": "Fundraises",
+      "date": "2026-12-02",
+      "company": "Alterome",
+      "value_musd": 140.0,
+      "name": "Nextech",
+      "lead": false
+    },
+    {
+      "category": "Fundraises",
+      "date": "2026-12-02",
+      "company": "Alterome",
+      "value_musd": 140.0,
+      "name": "Deerfield Management",
+      "lead": false
+    },
+    {
+      "category": "Fundraises",
+      "date": "2026-12-02",
+      "company": "Alterome",
+      "value_musd": 140.0,
+      "name": "OrbiMed",
+      "lead": false
+    },
+    {
+      "category": "Fundraises",
+      "date": "2026-12-02",
+      "company": "Alterome",
+      "value_musd": 140.0,
+      "name": "Canaan",
+      "lead": false
+    },
+    {
+      "category": "Fundraises",
+      "date": "2026-12-02",
+      "company": "CatalYm",
+      "value_musd": 153.0,
+      "name": "Pacific Bridge NY",
+      "lead": true
+    },
+    {
+      "category": "Fundraises",
+      "date": "2026-12-02",
+      "company": "CatalYm",
+      "value_musd": 153.0,
+      "name": "Gilde Healthcare",
+      "lead": true
+    },
+    {
+      "category": "Fundraises",
+      "date": "2026-12-02",
+      "company": "CatalYm",
+      "value_musd": 153.0,
+      "name": "Forbion",
+      "lead": false
+    },
+    {
+      "category": "Fundraises",
+      "date": "2026-12-02",
+      "company": "CatalYm",
+      "value_musd": 153.0,
+      "name": "Athos-KG",
+      "lead": false
+    },
+    {
+      "category": "Fundraises",
+      "date": "2026-12-02",
+      "company": "CatalYm",
+      "value_musd": 153.0,
+      "name": "Kos Biotechnology Partners",
+      "lead": false
+    },
+    {
+      "category": "Fundraises",
+      "date": "2026-12-02",
+      "company": "CatalYm",
+      "value_musd": 153.0,
+      "name": "Omega Funds",
+      "lead": false
+    },
+    {
+      "category": "Fundraises",
+      "date": "2026-12-02",
+      "company": "CatalYm",
+      "value_musd": 153.0,
+      "name": "Jeito Capital",
+      "lead": false
+    },
+    {
+      "category": "Fundraises",
+      "date": "2026-12-02",
+      "company": "CatalYm",
+      "value_musd": 153.0,
+      "name": "Novartis Ventures",
+      "lead": false
+    },
+    {
+      "category": "Fundraises",
+      "date": "2026-11-30",
+      "company": "Allink Biotherapeutics",
+      "value_musd": 70.0,
+      "name": "SDIC Unity Capital",
+      "lead": true
+    },
+    {
+      "category": "Fundraises",
+      "date": "2026-11-30",
+      "company": "Allink Biotherapeutics",
+      "value_musd": 70.0,
+      "name": "Huagai Capital",
+      "lead": false
+    },
+    {
+      "category": "Fundraises",
+      "date": "2026-11-30",
+      "company": "Allink Biotherapeutics",
+      "value_musd": 70.0,
+      "name": "TEDAVC",
+      "lead": false
+    },
     {
       "category": "Fundraises",
       "date": "2026-11-25",
